@@ -68,6 +68,21 @@ Reward modeling and RLHF robustness; LLM post-training and alignment; LLM evalua
   </div>
 </div>
 
+<div class="pub">
+  <div class="pub-thumb-wrap">
+    <img class="pub-thumb" src="/images/pubs/dvr.jpg" alt="Main figure of Distributionally-Verifiable Rewards" loading="lazy">
+    <span class="pub-badge">arXiv 2026</span>
+  </div>
+  <div class="pub-body">
+    <div class="pub-title"><a href="https://arxiv.org/abs/2611.28048">Distributionally-Verifiable Rewards for Human-Behavior Simulation</a></div>
+    <div class="pub-authors">Ruoyun Ma, <strong>Shuang Liu</strong>, Peiye Liu, Ao Qu, and Baichuan Mo</div>
+    <div class="pub-venue">arXiv preprint, 2026</div>
+    <div class="pub-links">
+      <a href="https://arxiv.org/abs/2611.28048">Paper</a>
+    </div>
+  </div>
+</div>
+
 ### *Conference Papers*
 
 <div class="pub">
