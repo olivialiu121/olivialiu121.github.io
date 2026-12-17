@@ -38,15 +38,17 @@ Reward modeling and RLHF robustness; LLM post-training and alignment; LLM evalua
   </div>
 </div>
 
+### *Conference Papers*
+
 <div class="pub">
   <div class="pub-thumb-wrap">
     <img class="pub-thumb" src="/images/pubs/sparseopd.jpg" alt="Main figure of Look Before You Select" loading="lazy">
-    <span class="pub-badge">arXiv 2026</span>
+    <span class="pub-badge">ICLR 2027</span>
   </div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://arxiv.org/abs/2609.34386">Look Before You Select: Rethinking Vocabulary Sparsification in On-Policy Distillation</a></div>
     <div class="pub-authors">Yongliang Miao, <strong>Shuang Liu</strong>, Yanguang Liu, Yandong Bai, and Mengnan Du</div>
-    <div class="pub-venue">arXiv preprint, 2026</div>
+    <div class="pub-venue">International Conference on Learning Representations (ICLR), 2027</div>
     <div class="pub-links">
       <a href="https://arxiv.org/abs/2609.34386">Paper</a>
     </div>
@@ -56,34 +58,17 @@ Reward modeling and RLHF robustness; LLM post-training and alignment; LLM evalua
 <div class="pub">
   <div class="pub-thumb-wrap">
     <img class="pub-thumb" src="/images/pubs/rewardexplainer.jpg" alt="Main figure of RewardExplainer" loading="lazy">
-    <span class="pub-badge">arXiv 2026</span>
+    <span class="pub-badge">ICLR 2027</span>
   </div>
   <div class="pub-body">
     <div class="pub-title"><a href="https://arxiv.org/abs/2609.33989">RewardExplainer: Learning Reward Model Explanations from Counterfactual Preference Feedback</a></div>
     <div class="pub-authors">Jingyi He, Nier Wu, <strong>Shuang Liu</strong>, Xin Wang, Mengnan Du, and Xia Hu</div>
-    <div class="pub-venue">arXiv preprint, 2026</div>
+    <div class="pub-venue">International Conference on Learning Representations (ICLR), 2027</div>
     <div class="pub-links">
       <a href="https://arxiv.org/abs/2609.33989">Paper</a>
     </div>
   </div>
 </div>
-
-<div class="pub">
-  <div class="pub-thumb-wrap">
-    <img class="pub-thumb" src="/images/pubs/dvr.jpg" alt="Main figure of Distributionally-Verifiable Rewards" loading="lazy">
-    <span class="pub-badge">arXiv 2026</span>
-  </div>
-  <div class="pub-body">
-    <div class="pub-title"><a href="https://arxiv.org/abs/2611.28048">Distributionally-Verifiable Rewards for Human-Behavior Simulation</a></div>
-    <div class="pub-authors">Ruoyun Ma, <strong>Shuang Liu</strong>, Peiye Liu, Ao Qu, and Baichuan Mo</div>
-    <div class="pub-venue">arXiv preprint, 2026</div>
-    <div class="pub-links">
-      <a href="https://arxiv.org/abs/2611.28048">Paper</a>
-    </div>
-  </div>
-</div>
-
-### *Conference Papers*
 
 <div class="pub">
   <div class="pub-thumb-wrap">
@@ -97,6 +82,21 @@ Reward modeling and RLHF robustness; LLM post-training and alignment; LLM evalua
     <div class="pub-links">
       <a href="https://arxiv.org/abs/2606.03131">Paper</a>
       <a href="https://github.com/olivialiu121/HARVE-Reward-Head-Editing">Code</a>
+    </div>
+  </div>
+</div>
+
+<div class="pub">
+  <div class="pub-thumb-wrap">
+    <img class="pub-thumb" src="/images/pubs/dvr.jpg" alt="Main figure of Distributionally-Verifiable Rewards" loading="lazy">
+    <span class="pub-badge">NeurIPS 2026 Workshop</span>
+  </div>
+  <div class="pub-body">
+    <div class="pub-title"><a href="https://arxiv.org/abs/2611.28048">Distributionally-Verifiable Rewards for Human-Behavior Simulation</a></div>
+    <div class="pub-authors">Ruoyun Ma, <strong>Shuang Liu</strong>, Peiye Liu, Ao Qu, and Baichuan Mo</div>
+    <div class="pub-venue">SocialAgent: Second Workshop on Large Language Models for Social Reasoning and Simulation, NeurIPS 2026</div>
+    <div class="pub-links">
+      <a href="https://arxiv.org/abs/2611.28048">Paper</a>
     </div>
   </div>
 </div>
